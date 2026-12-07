@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <!-- Keep in sync with var.dotnet_version in variables.tf -->
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>GreenApp</AssemblyName>
+    <RootNamespace>GreenApp</RootNamespace>
+  </PropertyGroup>
+
+</Project>
